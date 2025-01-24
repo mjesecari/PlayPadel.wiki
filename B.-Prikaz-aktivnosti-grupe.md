@@ -190,7 +190,4 @@ _**Kontinuirano osvježavanje**_
 
 # Dijagram pregleda promjena
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s GitHuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s GitHub.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+![Commits over time (1)](https://github.com/user-attachments/assets/92ff76b5-93bd-4dcb-8202-4e07a1ee9baa)
